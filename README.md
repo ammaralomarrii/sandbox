@@ -1,2 +1,3 @@
 # sandbox
-Sandbox.
+
+Scratch data.
